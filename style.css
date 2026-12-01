@@ -7,7 +7,7 @@
   --link-hover-bg: #1563bb;
   --border: #E6F1FF;
   --post-bg: #ffffff;
-  --bg-image: url("background.jpg");   /* set to none to remove */
+  --bg-image: none;   /* set to none to remove */
 
   --font: "Helvetica", Helvetica, Arial, sans-serif;
   --size-title: 14px;
