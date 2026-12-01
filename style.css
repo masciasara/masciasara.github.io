@@ -17,8 +17,8 @@
   --size-post-title: 12px;
 
   --sidebar-w: 200px;
-  --post-w: 300px;
-  --gap: 20px;
+  --post-w: 500px;
+  --gap: 40px;
 }
 
 * { box-sizing: border-box; }
