@@ -126,6 +126,13 @@ nav a.active {
   column-gap: var(--gap);
 }
 
+/* detail pages: one wide post instead of two columns */
+#posts.single { columns: auto; }
+#posts.single .post { font-size: 12px; line-height: 1.7; }
+#posts.single .perma { opacity: 1; text-align: left; }
+
+.more { text-align: right; font-size: var(--size-desc); letter-spacing: 0.1em; }
+
 .post {
   break-inside: avoid;
   margin-bottom: var(--gap);
@@ -142,6 +149,19 @@ nav a.active {
   color: var(--title);
   letter-spacing: 0.05em;
 }
+.post h3 {
+  margin: 12px 0 6px;
+  font-size: var(--size-desc);
+  font-weight: normal;
+  text-transform: lowercase;
+  letter-spacing: 0.1em;
+  border-bottom: 1px dashed var(--border);
+}
+.post h2 + h3 { margin-top: 0; }
+.talks { list-style: none; padding-left: 0 !important; }
+.talks li { margin-bottom: 7px; }
+.date { display: block; font-size: var(--size-desc); letter-spacing: 0.05em; }
+
 .post p { margin: 0 0 8px; }
 .post p:last-of-type { margin-bottom: 0; }
 .post ul { margin: 0; padding-left: 14px; }
