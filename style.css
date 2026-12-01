@@ -11,10 +11,10 @@
 
   --font: "Helvetica", Helvetica, Arial, sans-serif;
   --size-title: 14px;
-  --size-desc: 9px;
-  --size-nav: 9px;
-  --size-post: 11px;
-  --size-post-title: 12px;
+  --size-desc: 10px;
+  --size-nav: 11px;
+  --size-post: 12px;
+  --size-post-title: 14px;
 
   --sidebar-w: 200px;
   --post-w: 500px;
