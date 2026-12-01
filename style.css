@@ -1,15 +1,15 @@
 :root {
   --bg: #ffffff;
   --text: #888888;
-  --title: #1563bb;
-  --link: #1563bb;
+  --title: #6AB0FF;
+  --link: ##8AC0FF;
   --link-hover-text: #ffffff;
   --link-hover-bg: #1563bb;
-  --border: #a0a0a0;
+  --border: #E6F1FF;
   --post-bg: #ffffff;
   --bg-image: url("background.jpg");   /* set to none to remove */
 
-  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font: "Helvetica", Helvetica, Arial, sans-serif;
   --size-title: 14px;
   --size-desc: 9px;
   --size-nav: 9px;
