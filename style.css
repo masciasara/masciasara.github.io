@@ -1,11 +1,14 @@
 :root {
   --bg: #ffffff;
-  --text: #282828;
-  --title: #6AB0FF;
-  --link: #8AC0FF;
+  --text: #2C2B29;
+  --title: #1937B0;
+  --link: #7B2D9E;       /* purple */
+  --link-hover: #D1357F; /* pink */
   --link-hover-text: #ffffff;
-  --link-hover-bg: #1563bb;
-  --border: #E6F1FF;
+  --link-hover-bg: #1937B0;
+  --border: #E4DAF4;     /* pale lavender */
+  --date: #2E7D5B;       /* green */
+  --selection: #F9CFE3;  /* soft pink */
   --post-bg: #ffffff;
   --bg-image: none;   /* set to none to remove */
 
@@ -50,8 +53,10 @@ body::before {
   background: var(--bg) var(--bg-image) center / cover no-repeat;
 }
 
+::selection { background: var(--selection); color: var(--text); }
+
 a { color: var(--link); text-decoration: none; transition: color .3s, background .3s; }
-a:hover { color: var(--title); text-decoration: underline; }
+a:hover { color: var(--link-hover); text-decoration: underline; }
 
 /* ---------- sidebar (fixed, vertically centred) ---------- */
 #sidebar {
@@ -165,7 +170,7 @@ nav a.active {
 .post h2 + h3 { margin-top: 0; }
 .talks { list-style: none; padding-left: 0 !important; }
 .talks li { margin-bottom: 7px; }
-.date { display: block; font-size: var(--size-desc); letter-spacing: 0.05em; }
+.date { display: block; font-size: var(--size-desc); letter-spacing: 0.05em; color: var(--date); }
 
 .post p { margin: 0 0 8px; }
 .post p:last-of-type { margin-bottom: 0; }
